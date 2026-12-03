@@ -1,0 +1,240 @@
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+.profile-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+.profile-sidebar-card {
+  position: sticky;
+  top: 16px;
+  background: #fff;
+  border: 1px solid #eceef2;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px #1c29400a;
+}
+.profile-cover {
+  height: 79px;
+  background: radial-gradient(circle at 79% 10%, #ada5ff 0, #766be4 35%, #554cc1 100%);
+  position: relative;
+}
+.profile-cover:after {
+  content: '';
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 1px solid #ffffff27;
+  border-radius: 50%;
+  right: -23px;
+  top: 26px;
+}
+.profile-avatar-wrap {
+  position: relative;
+  margin: -32px 0 0 19px;
+  width: max-content;
+}
+.profile-avatar {
+  width: 67px;
+  height: 67px;
+  background: #f0eeff;
+  border: 4px solid white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  font-family: Manrope, sans-serif;
+  font-size: 24px;
+  color: #655bd1;
+  font-weight: 750;
+}
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.camera-button {
+  position: absolute;
+  right: -2px;
+  bottom: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #ebeaf5;
+  color: #766be0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.camera-button input,
+.resume-upload input {
+  display: none;
+}
+.profile-summary {
+  padding: 9px 18px 15px;
+  border-bottom: 1px solid #f0f1f4;
+}
+.profile-summary h3 {
+  font-size: 15px;
+}
+.profile-summary p {
+  margin: 4px 0 8px;
+  font-size: 10px;
+  color: #8e96a5;
+  line-height: 1.5;
+}
+.profile-location {
+  font-size: 10px;
+  color: #818a99;
+}
+.completion-box {
+  padding: 15px 18px 13px;
+  border-bottom: 1px solid #f0f1f4;
+}
+.completion-title {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #707a8b;
+}
+.completion-title b {
+  color: #544ac5;
+}
+.progress-track {
+  height: 5px;
+  border-radius: 9px;
+  background: #f0eff8;
+  margin-top: 9px;
+  overflow: hidden;
+}
+.progress-track span {
+  height: 100%;
+  display: block;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #665bd6, #9186f3);
+  transition: width 0.4s;
+}
+.completion-box p {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #a0a6b2;
+  font-size: 9px;
+  margin: 10px 0 0;
+}
+.completion-box p svg {
+  color: #9186ed;
+}
+.profile-sidebar-links {
+  padding: 7px 17px 12px;
+}
+.profile-sidebar-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 1px;
+  color: #717b8b;
+  font-size: 10px;
+}
+.profile-sidebar-links a svg:last-child {
+  margin-left: auto;
+}
+.profile-sidebar-links a:hover {
+  color: #5e54cf;
+}
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.profile-section {
+  padding: 18px 19px;
+}
+.profile-section .section-heading {
+  margin-bottom: 15px;
+}
+.profile-section h3 {
+  font-size: 16px;
+}
+.section-count {
+  font-family: Manrope, sans-serif;
+  color: #d2d5dc;
+  font-size: 18px;
+  font-weight: 700;
+}
+.resume-upload {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px dashed #dfe1e9;
+  border-radius: 9px;
+  padding: 11px;
+}
+.resume-file {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+  color: #7167da;
+}
+.resume-file span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.resume-file b {
+  font-size: 10px;
+  color: #485264;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.resume-file small {
+  font-size: 9px;
+  color: #989fac;
+}
+.resume-upload .button {
+  font-size: 10px;
+  padding: 7px 9px;
+}
+.profile-submit {
+  align-self: flex-end;
+  min-width: 140px;
+}
+@media (max-width: 850px) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+  .profile-sidebar-card {
+    position: relative;
+    top: 0;
+  }
+  .profile-cover {
+    height: 65px;
+  }
+  .profile-sidebar-links {
+    display: flex;
+    gap: 14px;
+  }
+}
+@media (max-width: 560px) {
+  .profile-section {
+    padding: 15px;
+  }
+  .profile-layout {
+    gap: 12px;
+  }
+  .resume-upload {
+    flex-wrap: wrap;
+  }
+  .resume-file {
+    flex-basis: 100%;
+  }
+}

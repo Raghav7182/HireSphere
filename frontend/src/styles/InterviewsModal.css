@@ -1,0 +1,14 @@
+.hiresphere-modal .modal-content {
+  border: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px #17203433;
+}
+.hiresphere-modal .feedback-modal {
+  box-shadow: none;
+  width: 100%;
+  padding: 21px;
+}
+.reschedule-form .reschedule-time {
+  margin-top: 12px;
+}

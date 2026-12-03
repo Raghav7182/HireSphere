@@ -1,0 +1,12 @@
+const router = require('express').Router();
+const job = require('../controllers/jobController');
+const { protect, allowRoles } = require('../middleware/authMiddleware');
+router.get('/', job.listJobs);
+router.get('/mine', protect, allowRoles('recruiter'), job.myJobs);
+router.get('/stats', protect, allowRoles('recruiter'), job.jobStats);
+router.get('/:id', job.getJob);
+router.post('/', protect, allowRoles('recruiter'), job.createJob);
+router.put('/:id', protect, allowRoles('recruiter'), job.updateJob);
+router.delete('/:id', protect, allowRoles('recruiter'), job.deleteJob);
+router.patch('/:id/review', protect, allowRoles('admin'), job.reviewJob);
+module.exports = router;

@@ -1,0 +1,243 @@
+.app-shell {
+  min-height: 100vh;
+}
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 244px;
+  background: #fff;
+  border-right: 1px solid #eceef3;
+  padding: 25px 16px 17px;
+  display: flex;
+  flex-direction: column;
+  z-index: 5;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+  color: #1f2737;
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -0.06em;
+}
+.brand > span:last-child > span {
+  color: #786be3;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #685de0;
+  color: white;
+  display: grid;
+  place-items: center;
+}
+.workspace-label {
+  margin: 42px 11px 12px;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  color: #a2a8b3;
+}
+.side-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.side-links a {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 11px;
+  color: #737d8e;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 550;
+  transition: 0.15s;
+}
+.side-links a:hover {
+  background: #f8f7ff;
+  color: #554ac7;
+}
+.side-links a.active {
+  background: #f0efff;
+  color: #5a4fce;
+  font-weight: 700;
+}
+.sidebar-bottom {
+  margin-top: auto;
+  border-top: 1px solid #eff0f4;
+  padding: 17px 3px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+.avatar-small {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eae8ff;
+  color: #5d53cb;
+  display: grid;
+  place-items: center;
+  font-weight: 750;
+  font-size: 13px;
+  flex: none;
+}
+.profile-chip-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.profile-chip-copy b {
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 130px;
+}
+.profile-chip-copy span {
+  font-size: 10px;
+  color: #9299a6;
+  text-transform: capitalize;
+}
+.logout-button {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  color: #969dab;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+}
+.logout-button:hover {
+  background: #fff0ef;
+  color: #bd5651;
+}
+.app-main {
+  margin-left: 244px;
+  min-height: 100vh;
+}
+.topbar {
+  height: 63px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 38px;
+  background: #fff;
+  border-bottom: 1px solid #eceef3;
+}
+.breadcrumb {
+  font-size: 11px;
+  color: #929aa7;
+}
+.breadcrumb span {
+  padding: 0 9px;
+  color: #c0c4cd;
+}
+.breadcrumb b {
+  color: #414b5b;
+  font-weight: 650;
+}
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+  color: #7e8796;
+}
+.online-indicator {
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  background: #54bd84;
+  box-shadow: 0 0 0 3px #54bd841c;
+}
+.avatar-top {
+  margin-left: 9px;
+  width: 30px;
+  height: 30px;
+  font-size: 11px;
+}
+.page-wrap {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 32px 38px 56px;
+}
+@media (max-width: 900px) {
+  .sidebar {
+    width: 205px;
+  }
+  .app-main {
+    margin-left: 205px;
+  }
+  .topbar {
+    padding: 0 24px;
+  }
+  .page-wrap {
+    padding: 27px 24px 44px;
+  }
+}
+@media (max-width: 680px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: auto;
+    inset: auto;
+    padding: 11px 14px;
+    border-right: 0;
+    border-bottom: 1px solid #eceef3;
+  }
+  .brand {
+    font-size: 17px;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
+  .workspace-label,
+  .sidebar-bottom {
+    display: none;
+  }
+  .side-links {
+    flex-direction: row;
+    overflow-x: auto;
+    margin-top: 12px;
+    padding-bottom: 2px;
+  }
+  .side-links a {
+    white-space: nowrap;
+    height: 36px;
+    padding: 0 9px;
+    font-size: 11px;
+  }
+  .side-links a svg {
+    width: 15px;
+  }
+  .app-main {
+    margin: 0;
+  }
+  .topbar {
+    height: 48px;
+    padding: 0 16px;
+  }
+  .topbar-right {
+    display: none;
+  }
+  .page-wrap {
+    padding: 22px 15px 35px;
+  }
+}

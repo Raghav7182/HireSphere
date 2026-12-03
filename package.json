@@ -1,0 +1,17 @@
+{
+  "name": "hiresphere",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --prefix backend run dev",
+    "client": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "format": "prettier --write \"frontend/src/**/*.{js,jsx,css}\" \"frontend/vite.config.js\" \"frontend/index.html\" \"backend/**/*.js\" \"package.json\" \"backend/package.json\" \"frontend/package.json\" \"README.md\" \"DOCUMENTATION.md\" \"docs/**/*.md\"",
+    "format:check": "prettier --check \"frontend/src/**/*.{js,jsx,css}\" \"frontend/vite.config.js\" \"frontend/index.html\" \"backend/**/*.js\" \"package.json\" \"backend/package.json\" \"frontend/package.json\" \"README.md\" \"DOCUMENTATION.md\" \"docs/**/*.md\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "prettier": "^3.10.1"
+  }
+}

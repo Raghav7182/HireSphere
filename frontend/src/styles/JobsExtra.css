@@ -1,0 +1,56 @@
+.job-view-tabs {
+  display: flex;
+  gap: 7px;
+}
+.job-view-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #858d9a;
+  font-size: 10px;
+}
+.job-view-tabs button.selected {
+  background: #fff;
+  border-color: #e8e9ef;
+  color: #5e54cf;
+  font-weight: 700;
+}
+.job-view-tabs button span {
+  padding: 2px 5px;
+  border-radius: 99px;
+  background: #efedff;
+  color: #6258cf;
+  font-size: 9px;
+}
+.recruiter-job-actions {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.recruiter-job-actions button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.recruiter-job-actions .close-job {
+  color: #b46a68;
+}
+.guest-login {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f5f3ff;
+  color: #6258cf;
+  font-size: 11px;
+  font-weight: 650;
+}
+.guest-login span {
+  font-size: 16px;
+}
