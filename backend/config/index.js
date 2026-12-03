@@ -17,7 +17,7 @@ module.exports = {
   supabaseSecretKey: process.env.SUPABASE_SECRET_KEY,
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
   port: Number.parseInt(process.env.PORT || '5000', 10),
-  clientUrl: process.env.CLIENT_URL || 'http://localhost:5173',
+  clientUrl: process.env.CLIENT_URL ,
   nodeEnv: process.env.NODE_ENV || 'development',
   passwordResetMinutes: 30
 };
