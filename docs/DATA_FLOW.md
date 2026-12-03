@@ -12,7 +12,7 @@ flowchart LR
   App --> Guard[ProtectedRoute: signed-in and role check]
   Guard --> Pages[Candidate, recruiter, admin and shared pages]
   Pages --> Redux[Redux Toolkit slices for shared state]
-  Pages --> Api[fetch using VITE_API_BASE_URL]
+  Pages --> Api[fetch using API_BASE_URL]
   Api --> Server[Express server]
   Server --> Routes[Route modules]
   Routes --> Auth[protect and allowRoles middleware]

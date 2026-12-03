@@ -45,7 +45,7 @@ Public registration creates candidate or recruiter accounts. Admin access is int
 
 ## Configuration
 
-Backend settings live in Render's environment settings or local `backend/.env`; `backend/config/index.js` loads them. Use `backend/.env.example` as the local template. Add `SUPABASE_URL` and `SUPABASE_SECRET_KEY` to the backend environment for uploads. Keep the Supabase secret key on Render/backend only. Frontend settings live in Vercel's environment settings or local `frontend/.env`; see `frontend/.env.example`. Set `VITE_API_BASE_URL` to the deployed backend origin when building the frontend. For local development it defaults to `http://localhost:5000`. Set backend `CLIENT_URL` to the frontend origin so browser requests are allowed; `PORT` sets the backend port.
+Backend settings live in Render's environment settings or local `backend/.env`; `backend/config/index.js` loads them. Use `backend/.env.example` as the local template. Add `SUPABASE_URL` and `SUPABASE_SECRET_KEY` to the backend environment for uploads. Keep the Supabase secret key on Render/backend only. Frontend settings live in Vercel's environment settings or local `frontend/.env`; see `frontend/.env.example`. Set `API_BASE_URL` to the deployed backend origin when building the frontend. For local development it defaults to `http://localhost:5000`. Set backend `CLIENT_URL` to the frontend origin so browser requests are allowed; `PORT` sets the backend port.
 
 Password reset generates a one-time expiring token. Development responses expose the token for local testing. Email delivery is not implemented, so production password reset needs a mail delivery integration before it can send users a reset link.
 

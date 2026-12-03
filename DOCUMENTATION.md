@@ -56,7 +56,7 @@ docs/
 1. `frontend/src/main.jsx` creates the React root, wraps the app in Redux `Provider` and `BrowserRouter`, then renders `App`.
 2. `App.jsx` declares routes. `Shell` supplies the shared navigation/layout for app pages. `ProtectedRoute` reads the current user from Redux: if absent, it redirects to login; if a route declares roles and the user's role is not included, it redirects to that role's home path.
 3. The root `npm run dev` script starts backend and frontend through `concurrently`. The backend loads `backend/.env` through `backend/config/index.js`, connects to MongoDB, and only starts listening when the connection succeeds. Vite uses its default port; Express listens on `PORT` (default 5000).
-4. The frontend uses `VITE_API_BASE_URL` for calls. It defaults to `http://localhost:5000`; set it in Vercel before the frontend build to point to the deployed backend.
+4. The frontend uses `API_BASE_URL` for calls. It defaults to `http://localhost:5000`; set it in Vercel before the frontend build to point to the deployed backend.
 
 ## 5. Authentication and authorization
 
@@ -143,7 +143,7 @@ For local development, copy `backend/.env.example` to `backend/.env`. For Render
 - `JWT_EXPIRES_IN`: optional JWT lifetime; defaults to 7 days.
 - `DNS_SERVERS`: optional comma-separated resolvers for Atlas SRV lookup; leave unset if the system resolver works.
 
-For local development, copy `frontend/.env.example` to `frontend/.env`. In Vercel, set `VITE_API_BASE_URL` to the Render backend URL before building. `.env` is ignored by Git; `.env.example` files are safe templates.
+For local development, copy `frontend/.env.example` to `frontend/.env`. In Vercel, set `API_BASE_URL` to the Render backend URL before building. `.env` is ignored by Git; `.env.example` files are safe templates.
 
 ## 9. Formatting and build
 
