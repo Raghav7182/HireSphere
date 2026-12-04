@@ -2,6 +2,9 @@
 
 HireSphere is a recruitment and applicant tracking application. Candidates find jobs and manage applications; recruiters maintain company details, post openings, review applicants and schedule interviews; administrators moderate users, companies, jobs and reports.
 
+## Run On Anywhere 
+https://hire-sphere-xi.vercel.app/jobs
+
 ## Run locally
 
 ### Requirements
